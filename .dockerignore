@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.venv/
+*.db*
+*.sqlite*
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.log
+*.pem
+uploads/
+.git/
